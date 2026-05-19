@@ -1,4 +1,4 @@
-# Autonomous-NMR-Mixture-Analyzer
+# MixSense
 
 AI-agent framework for quantifying chemical mixtures from crude ¹H NMR spectra.
 
@@ -142,3 +142,5 @@ If WD is high, re-check that all NMR-visible species (solvent, reagents, byprodu
 - **Peaks don't align** — usually a ppm-referencing offset in the crude spectrum; the agent will flag it.
 
 ---
+
+See `CLAUDE.md` for full architecture, skill standards, and coding conventions.
