@@ -143,4 +143,4 @@ If WD is high, re-check that all NMR-visible species (solvent, reagents, byprodu
 
 ---
 
-See `CLAUDE.md` for full architecture, skill standards, and coding conventions.
+
